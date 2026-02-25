@@ -36,7 +36,7 @@ Base layer is focused on alpha input and fast typing.
 Important combos from the Vial config:
 
 - `LShift + RShift` -> `Caps Lock`
-- `MO(4) + MO(5)` -> `MO(6)` while both are held
+- `MO(4) + MO(5)` -> `MO(6)` while any of one is held after press
 - `MO(4) + Space` -> `Enter`
 
 The `MO(4) + Space` combo is a convenience/safety combo to reduce false actions when `Space` is hit first. On layer 4, that same thumb key is already `Enter`.
