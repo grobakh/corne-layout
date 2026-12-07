@@ -6,7 +6,7 @@ A four-layer [Vial](https://vial.rocks/) keymap for the 46-key W-Corne split key
 
 ![All layers](assets/overview.svg)
 
-White: Iris base. Blue, top left: symbols, digits and navigation (hold `⌫` or `⌦`). Orange, top right: media, mouse and system (hold `⏎`). Grey, bottom left: QWERTY.
+White: Iris base. Blue, top left: symbols, digits and navigation (hold `⌫` or `⌦`). Orange, top right: media, mouse and system (hold `⏎`). Grey, bottom left: QWERTY for Russian and gaming.
 
 ## Principles
 
@@ -28,7 +28,7 @@ White: Iris base. Blue, top left: symbols, digits and navigation (hold `⌫` or 
 
 The alphas are [Iris](https://grobakh.github.io/iris/): `srnt` under the left hand, `caei` under the right, `ou` above `ae`, `z x , . /` in their usual places.
 
-## Layer 1: QWERTY
+## Layer 1: QWERTY · Russian · gaming
 
 ![QWERTY](assets/layer-qwerty.svg)
 
