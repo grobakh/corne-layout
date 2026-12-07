@@ -32,14 +32,17 @@ The alphas are [Iris](https://grobakh.github.io/iris/): `srnt` under the left ha
 
 ![QWERTY](assets/layer-qwerty.svg)
 
-The same frame with QWERTY letters; `'` moves to the right outer column. A default layer, set and cleared from the system layer. Used for Russian ЙЦУКЕН, games and guests.
+The same frame with QWERTY letters; `'` moves to the right outer column. A default layer, set and cleared from the system layer. Used for games and for Russian ЙЦУКЕН, where the right-edge keys `[ ; ' , .` type х ж э б ю; Russian takes its comma and period from layer 5.
 
 ## Layer 5: symbols, digits, navigation (hold `⌫` or `⌦`)
 
 ![Symbols and navigation](assets/layer-sym-nav.svg)
 
 - Left: `1–5`; inverted-T arrows with `Home`/`End` beside `↑` and `PgUp`/`PgDn` on the inner column; `⌘` and `⌥` on the pinky column next to the arrows; `⎋` top outer.
-- Right: `6–0`; `- ( ) [ ]` on the home row; `= ; ^ & *` on the bottom row; `` ` `` `\` on the outer column.
+- Right: `6–0`; `- ( ) [ ]` on the home row; `= * ^ & ;` on the bottom row; `` ` `` `\` on the outer column.
+  - `^` `&` under the comma and period are Shift + `6` `7`: the macOS Russian layout turns them into `,` `.`.
+  - `*` is the numpad asterisk, the same in English and Russian, next to `=` / `+`.
+  - `;` has no key on the Iris base and takes the key under `/ ?`.
 - Key overrides on this layer: Shift + `(` `)` → `<` `>`; Shift + `[` `]` → `[` `]`. Shift + `=` → `=` and Shift + `\` → `\` are present but disabled.
 
 ## Layer 6: media, mouse, system (hold `⏎`)
