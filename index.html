@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>W-Corne keymap · Iris on 46 keys</title>
+<meta name="description" content="A four-layer Vial keymap for the 46-key W-Corne split keyboard, built around the Iris alpha layout. Every layer, combo and setting explained.">
+<meta name="color-scheme" content="dark">
+<meta property="og:title" content="W-Corne keymap · Iris on 46 keys">
+<meta property="og:description" content="A four-layer Vial keymap for the W-Corne split keyboard, built around the Iris alpha layout.">
+<meta property="og:image" content="https://grobakh.github.io/corne-layout/assets/overview.svg">
+<link rel="alternate" hreflang="ru" href="https://grobakh.github.io/corne-layout/ru/">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="./">W-Corne <span>keymap</span></a>
+    <nav class="topnav">
+      <a href="#overview">Overview</a>
+      <a href="#base">Iris</a>
+      <a href="#qwerty">QWERTY</a>
+      <a href="#symbols">Symbols</a>
+      <a href="#system">System</a>
+      <a href="#combos">Combos</a>
+      <a href="#macos">macOS</a>
+      <a href="https://grobakh.github.io/iris/">Iris layout ↗</a>
+    </nav>
+    <a class="lang" href="ru/" hreflang="ru">RU</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <p class="eyebrow">Vial · QMK · W-Corne</p>
+    <h1>A keymap for <span class="grad">the Iris layout</span> on 46 keys</h1>
+    <p class="lede">Four layers on a column-staggered split board: the Iris alphas, a QWERTY fallback, one layer for symbols, digits and navigation, and one for media, mouse and the operating system. No home-row mods. Every modifier is a key of its own, and it stays in the same place on every layer.</p>
+    <div class="buttons">
+      <a class="btn primary" href="vial/corne.vil" download>Download corne.vil</a>
+      <a class="btn" href="https://grobakh.github.io/iris/">Read about Iris →</a>
+      <a class="btn" href="https://github.com/grobakh/corne-layout">GitHub</a>
+    </div>
+    <ul class="chips">
+      <li><b>Board</b>W-Corne, 46 keys (42 in use)</li>
+      <li><b>Shape</b>split, column stagger</li>
+      <li><b>Switches</b>Kailh Choc low-profile silent</li>
+      <li><b>Firmware</b>Vial (QMK)</li>
+      <li><b>Layers</b>4</li>
+      <li><b>Base</b>Iris</li>
+      <li><b>Home-row mods</b>none</li>
+      <li><b>OS</b>macOS</li>
+    </ul>
+  </section>
+
+  <section id="overview" class="wide">
+    <figure>
+      <img src="assets/overview.svg" alt="All four layers of the W-Corne keymap on one picture: Iris in the centre of each key, symbols and navigation in blue at the top left, media and system in orange at the top right, QWERTY in grey at the bottom left.">
+      <ul class="legend">
+        <li><span class="swatch" style="background:#e8eaf0"></span>Iris, the base layer (centre)</li>
+        <li><span class="swatch" style="background:#6cb6ff"></span>Symbols, digits, navigation: hold <kbd>⌫</kbd> or <kbd>⌦</kbd> (top left)</li>
+        <li><span class="swatch" style="background:#ffaa5a"></span>Media, mouse, system: hold <kbd>⏎</kbd> (top right)</li>
+        <li><span class="swatch" style="background:#a7afbd"></span>QWERTY base (bottom left)</li>
+      </ul>
+      <figcaption>The whole keymap on one board. Dashed keys are the two inner keys of each half; they are left empty.</figcaption>
+    </figure>
+  </section>
+
+  <div class="col">
+    <h2><span class="num">00</span>How it is built</h2>
+    <div class="cards">
+      <div class="card"><h4>Modifiers are keys</h4><p><kbd>⌃</kbd> and <kbd>⇧</kbd> sit on the left outer column, <kbd>⌘</kbd> on the left outer thumb, <kbd>⌥</kbd> under <kbd>⎋</kbd> on the right outer thumb. Nothing on the home row turns into a modifier when you roll over it.</p></div>
+      <div class="card"><h4>Two doors to symbols</h4><p><kbd>⌫</kbd> and <kbd>⌦</kbd> both hold the symbol layer, one per thumb. Whichever hand is not typing the symbol holds the layer.</p></div>
+      <div class="card"><h4>Two Shifts</h4><p>Each half has a plain Shift on its bottom outer key, so a capital is typed with the opposite hand. Both together are Caps Lock.</p></div>
+      <div class="card"><h4>Enter on a thumb</h4><p>Tap the right inner thumb for <kbd>⏎</kbd>, hold it for the system layer. <kbd>⌃</kbd>+<kbd>␣</kbd> is a second Enter for the left hand.</p></div>
+      <div class="card"><h4>The same skeleton everywhere</h4><p>Modifiers and thumbs keep their places on all four layers, so <kbd>⌘</kbd><kbd>←</kbd>, <kbd>⇧</kbd><kbd>⌥</kbd><kbd>→</kbd> and the rest chord without thinking.</p></div>
+      <div class="card"><h4>Quiet timing</h4><p>Tapping term 165 ms with permissive hold: a key tapped while a thumb layer key is down takes the layer at once, and an overlapping roll stays a tap.</p></div>
+    </div>
+
+    <h2 id="base"><span class="num">L0</span>Iris, the base layer</h2>
+    <span class="layer-tag"><i style="background:#e8eaf0"></i>default layer</span>
+  </div>
+  <figure class="bleed">
+    <img src="assets/layer-base.svg" alt="Layer 0: the Iris alpha layout with Tab, Control and Shift on the left outer column, brackets and Shift on the right outer column, and the thumbs Command, Backspace, Space, Enter, Delete, Escape.">
+  </figure>
+  <div class="col">
+    <p>The thirty alpha keys carry <strong>Iris</strong>, my own layout: <code>s r n t</code> under the left fingers, <code>c a e i</code> under the right, <code>o u</code> above <code>a e</code>, and <code>z x , . /</code> where every QWERTY typist already expects them. The left hand types <code>f l h w k</code> / <code>s r n t b</code> / <code>z x m d v</code>, the right hand <code>q p o u j</code> / <code>y c a e i</code> / <code>' g , . /</code>.</p>
+    <a class="xlink" href="https://grobakh.github.io/iris/">
+      <span>
+        <span class="k">The layout on this layer</span>
+        <span class="t">Iris: why these letters sit where they sit</span>
+        <span class="d">The core, the comparison with Focal and the physical simulator that ranks Iris first of 313 layouts.</span>
+      </span>
+      <span class="arrow">→</span>
+    </a>
+    <div class="tablewrap"><table>
+      <thead><tr><th>Position</th><th>Tap</th><th>Hold</th></tr></thead>
+      <tbody>
+        <tr><td>Left outer column</td><td><kbd>⇥</kbd> · <kbd>⌃</kbd> · <kbd>⇧</kbd></td><td>—</td></tr>
+        <tr><td>Right outer column</td><td><kbd>[</kbd> · <kbd>]</kbd> · <kbd>⇧</kbd></td><td>Shift gives <kbd>{</kbd> <kbd>}</kbd></td></tr>
+        <tr><td>Left thumbs, outer → inner</td><td><kbd>⌘</kbd> · <kbd>⌫</kbd> · <kbd>␣</kbd></td><td><kbd>⌫</kbd> holds symbols</td></tr>
+        <tr><td>Right thumbs, inner → outer</td><td><kbd>⏎</kbd> · <kbd>⌦</kbd> · <kbd>⎋</kbd></td><td><kbd>⏎</kbd> holds system, <kbd>⌦</kbd> holds symbols, <kbd>⎋</kbd> is <kbd>⌥</kbd></td></tr>
+        <tr><td>Bottom row punctuation</td><td><kbd>'</kbd> <kbd>,</kbd> <kbd>.</kbd> <kbd>/</kbd></td><td>Shift gives <kbd>"</kbd> <kbd>&lt;</kbd> <kbd>&gt;</kbd> <kbd>?</kbd></td></tr>
+      </tbody>
+    </table></div>
+
+    <h2 id="qwerty"><span class="num">L1</span>QWERTY</h2>
+    <span class="layer-tag"><i style="background:#a7afbd"></i>a default layer, set from the system layer</span>
+  </div>
+  <figure class="bleed">
+    <img src="assets/layer-qwerty.svg" alt="Layer 1: plain QWERTY alphas on the same frame of modifiers and thumbs.">
+  </figure>
+  <div class="col">
+    <p>The same frame with QWERTY letters. <code>;</code> takes the right pinky home key and <code>'</code> moves to the right outer column. It is a <em>default</em> layer, not a momentary one: the system layer has a key that makes QWERTY the base and a key that brings Iris back. QWERTY serves the Russian ЙЦУКЕН input source, games, and anyone who borrows the board.</p>
+
+    <h2 id="symbols"><span class="num">L5</span>Symbols, digits and navigation</h2>
+    <span class="layer-tag"><i style="background:#6cb6ff"></i>hold <kbd>⌫</kbd> or <kbd>⌦</kbd></span>
+  </div>
+  <figure class="bleed">
+    <img src="assets/layer-sym-nav.svg" alt="Layer 5: digits 1 to 5 and navigation on the left hand, digits 6 to 0 and symbols on the right hand. Small grey legends show what Shift gives.">
+  </figure>
+  <div class="col">
+    <p><strong>Left hand: navigation.</strong> Digits <code>1–5</code> on the top row. Arrows form an inverted T under ring, middle and index: <kbd>↑</kbd> on the home row, <kbd>←</kbd> <kbd>↓</kbd> <kbd>→</kbd> below. <kbd>Home</kbd> and <kbd>End</kbd> flank <kbd>↑</kbd>, <kbd>PgUp</kbd> and <kbd>PgDn</kbd> take the inner column. The pinky column holds <kbd>⌘</kbd> and <kbd>⌥</kbd> right beside the arrows, so <kbd>⌘</kbd><kbd>←</kbd> (line start) and <kbd>⌥</kbd><kbd>→</kbd> (next word) are one hand's work while the right thumb holds the layer. <kbd>⎋</kbd> sits on the top outer key.</p>
+    <p><strong>Right hand: digits and symbols.</strong> Digits <code>6–0</code> on the top row; <code>- ( ) [ ]</code> on the home row; <code>= ; ^ &amp; *</code> on the bottom row; <code>` \</code> on the outer column. The grey legends on the picture show what Shift gives.</p>
+
+    <h3>Every ASCII symbol, and where it lives</h3>
+    <div class="tablewrap"><table>
+      <thead><tr><th>Symbols</th><th>Where</th></tr></thead>
+      <tbody>
+        <tr><td><kbd>!</kbd> <kbd>@</kbd> <kbd>#</kbd> <kbd>$</kbd> <kbd>%</kbd></td><td>Symbol layer, Shift + <code>1–5</code></td></tr>
+        <tr><td><kbd>^</kbd> <kbd>&amp;</kbd> <kbd>*</kbd></td><td>Symbol layer, right bottom row (also Shift + <code>6 7 8</code>)</td></tr>
+        <tr><td><kbd>(</kbd> <kbd>)</kbd></td><td>Symbol layer, right home row under index and middle</td></tr>
+        <tr><td><kbd>&lt;</kbd> <kbd>&gt;</kbd></td><td>Symbol layer, Shift + <kbd>(</kbd> <kbd>)</kbd>; also Shift + <kbd>,</kbd> <kbd>.</kbd> on the base</td></tr>
+        <tr><td><kbd>[</kbd> <kbd>]</kbd></td><td>Symbol layer home row; also the base right outer column</td></tr>
+        <tr><td><kbd>{</kbd> <kbd>}</kbd></td><td>Base, Shift + <kbd>[</kbd> <kbd>]</kbd></td></tr>
+        <tr><td><kbd>-</kbd> <kbd>_</kbd> · <kbd>=</kbd> <kbd>+</kbd></td><td>Symbol layer, inner column, with and without Shift</td></tr>
+        <tr><td><kbd>;</kbd> <kbd>:</kbd></td><td>Symbol layer, under the index finger's <kbd>(</kbd></td></tr>
+        <tr><td><kbd>`</kbd> <kbd>~</kbd> · <kbd>\</kbd> <kbd>|</kbd></td><td>Symbol layer, right outer column</td></tr>
+        <tr><td><kbd>'</kbd> <kbd>"</kbd> · <kbd>,</kbd> <kbd>.</kbd> <kbd>/</kbd> <kbd>?</kbd></td><td>Base layer, bottom row</td></tr>
+      </tbody>
+    </table></div>
+
+    <h3>Key overrides</h3>
+    <p>Four Vial key overrides act on the symbol layer only:</p>
+    <div class="tablewrap"><table>
+      <thead><tr><th>Shift +</th><th>Gives</th><th>Why</th></tr></thead>
+      <tbody>
+        <tr><td><kbd>(</kbd> · <kbd>)</kbd></td><td><kbd>&lt;</kbd> · <kbd>&gt;</kbd></td><td>Angle brackets on the same keys as round ones, for generics and HTML.</td></tr>
+        <tr><td><kbd>[</kbd> · <kbd>]</kbd></td><td><kbd>[</kbd> · <kbd>]</kbd></td><td>A square bracket typed while Shift is still down from the previous symbol stays a square bracket.</td></tr>
+      </tbody>
+    </table></div>
+    <p>Two more overrides, Shift + <kbd>=</kbd> → <kbd>=</kbd> and Shift + <kbd>\</kbd> → <kbd>\</kbd>, are kept in the file but switched off, so <kbd>+</kbd> and <kbd>|</kbd> work as usual.</p>
+
+    <h2 id="system"><span class="num">L6</span>Media, mouse and system</h2>
+    <span class="layer-tag"><i style="background:#ffaa5a"></i>hold <kbd>⏎</kbd></span>
+  </div>
+  <figure class="bleed">
+    <img src="assets/layer-media-mouse.svg" alt="Layer 6: layout and input-source switches, mouse keys and wheel on the left hand; function keys F1 to F12 and volume on the right hand.">
+  </figure>
+  <div class="col">
+    <p><strong>Left hand: switches and mouse.</strong> The top row reads <kbd>⏯</kbd> · <kbd>Iris</kbd> · <kbd>ABC</kbd> · <kbd>QWERTY</kbd> · <kbd>RU</kbd> · <kbd>ΕΛ</kbd>. <kbd>Iris</kbd> and <kbd>QWERTY</kbd> set the default layer; <kbd>ABC</kbd>, <kbd>RU</kbd> and <kbd>ΕΛ</kbd> send <kbd>⌃⌥⌘</kbd> + <kbd>1</kbd> / <kbd>2</kbd> / <kbd>3</kbd>, which macOS turns into an input source (see <a href="#macos">below</a>). The mouse pointer forms the same inverted T as the arrows; the horizontal wheel flanks <kbd>M↑</kbd>, the vertical wheel takes the inner column. The thumbs click: <kbd>Click</kbd> on the space thumb, <kbd>R·Click</kbd> on the backspace thumb, and <kbd>⌃⌥⌘</kbd> on the outer thumb.</p>
+    <p><strong>Right hand: function keys and volume.</strong> <code>F1–F12</code> stand in a 3 × 4 block like a numpad: <code>F9–F12</code> on top, <code>F5–F8</code> on the home row, <code>F1–F4</code> at the bottom. The index's inner column holds <kbd>Mute</kbd>, <kbd>Vol−</kbd>, <kbd>Vol+</kbd>. The outer column sends <kbd>⌃⌥⌘</kbd> + <kbd>[</kbd> / <kbd>]</kbd>: previous and next application.</p>
+
+    <h2 id="combos"><span class="num">⌁</span>Combos</h2>
+    <p>Two keys pressed within 50 ms of each other.</p>
+    <div class="tablewrap"><table>
+      <thead><tr><th>Keys</th><th>Gives</th><th>What for</th></tr></thead>
+      <tbody>
+        <tr><td><kbd>⇧</kbd> + <kbd>⇧</kbd></td><td>Caps Lock</td><td>Both Shifts at once.</td></tr>
+        <tr><td><kbd>⌃</kbd> + <kbd>␣</kbd></td><td><kbd>⏎</kbd></td><td>Enter with the left hand alone, while the right hand is on the mouse.</td></tr>
+        <tr><td><kbd>⌃</kbd> + <kbd>⌘</kbd></td><td><kbd>⌘</kbd><kbd>V</kbd></td><td>Paste with the left hand alone.</td></tr>
+      </tbody>
+    </table></div>
+
+    <h2 id="macos"><span class="num">⌘</span>The macOS side</h2>
+    <p>The keyboard sends <kbd>⌃⌥⌘</kbd> chords; <a href="https://www.hammerspoon.org/">Hammerspoon</a> turns them into actions. <kbd>⌃⌥⌘</kbd> is the <em>lead</em>; the system layer has it on the outer thumb.</p>
+    <div class="tablewrap"><table>
+      <thead><tr><th>Lead +</th><th>Action</th></tr></thead>
+      <tbody>
+        <tr><td><kbd>1</kbd> · <kbd>2</kbd> · <kbd>3</kbd></td><td>Input source ABC · Russian · Greek</td></tr>
+        <tr><td><kbd>[</kbd> · <kbd>]</kbd></td><td>Previous · next application; with <kbd>⇧</kbd>, previous · next window of the current one</td></tr>
+        <tr><td><kbd>,</kbd> · <kbd>.</kbd></td><td>Move the window to the previous · next display</td></tr>
+        <tr><td><kbd>/</kbd></td><td>Window switcher</td></tr>
+        <tr><td><kbd>⇥</kbd></td><td>Quick-access terminal</td></tr>
+        <tr><td><kbd>z</kbd> · <kbd>m</kbd> · <kbd>x</kbd></td><td>Window zoom · medium · full</td></tr>
+        <tr><td>a letter</td><td>Launch or focus an application</td></tr>
+      </tbody>
+    </table></div>
+    <p>The top row of the system layer pairs each language with the base layer it is typed on: <kbd>Iris</kbd> + <kbd>ABC</kbd> for English; <kbd>QWERTY</kbd> + <kbd>RU</kbd> for Russian, whose ЙЦУКЕН layout is positional and expects QWERTY key codes; <kbd>ΕΛ</kbd> for Greek, whose macOS layout is phonetic, so α, β, γ land on the Iris keys of a, b, g.</p>
+
+    <h2 id="settings"><span class="num">⏱</span>QMK settings</h2>
+    <div class="tablewrap"><table>
+      <thead><tr><th>Setting</th><th class="n">Value</th></tr></thead>
+      <tbody>
+        <tr><td>Tapping term</td><td class="n">165 ms</td></tr>
+        <tr><td>Permissive hold</td><td class="n">on</td></tr>
+        <tr><td>Combo term</td><td class="n">50 ms</td></tr>
+        <tr><td>Auto Shift</td><td class="n">off</td></tr>
+        <tr><td>Mouse keys</td><td class="n">QMK defaults</td></tr>
+      </tbody>
+    </table></div>
+
+    <h2 id="files"><span class="num">↓</span>Files</h2>
+    <ul>
+      <li><a href="vial/corne.vil"><code>vial/corne.vil</code></a>: the keymap. Open <a href="https://vial.rocks/">Vial</a>, connect the board, <em>File → Load saved layout</em>.</li>
+      <li><a href="tools/render_keymap.py"><code>tools/render_keymap.py</code></a>: draws every picture on this page from the <code>.vil</code>. Run <code>python3 tools/render_keymap.py</code> after changing the keymap.</li>
+    </ul>
+
+    <a class="xlink" href="https://grobakh.github.io/iris/">
+      <span>
+        <span class="k">Next</span>
+        <span class="t">The Iris alpha layout</span>
+        <span class="d">An article on the layout this keymap is built for: its core, its numbers and the simulator behind them.</span>
+      </span>
+      <span class="arrow">→</span>
+    </a>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="wide">
+    <span>W-Corne keymap by <a href="https://github.com/grobakh">grobakh</a></span>
+    <span><a href="https://grobakh.github.io/iris/">Iris layout</a> · <a href="https://github.com/grobakh/corne-layout">Source</a> · <a href="ru/" hreflang="ru">Русская версия</a></span>
+  </div>
+</footer>
+</body>
+</html>

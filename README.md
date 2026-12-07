@@ -1,87 +1,73 @@
-# Corne Vial Layout
+# W-Corne keymap
 
-This repository describes my current Corne Vial key layout.
+A four-layer [Vial](https://vial.rocks/) keymap for the 46-key W-Corne split keyboard (Kailh Choc low-profile silent switches), built around the **[Iris](https://grobakh.github.io/iris/)** alpha layout.
 
-## Repository structure
+**Site:** https://grobakh.github.io/corne-layout/ · [Русская версия](https://grobakh.github.io/corne-layout/ru/)
 
-- `vial/` contains my current Vial configuration (`corne.vil`).
-- `assets/` contains layer screenshots and visuals.
+![All layers](assets/overview.svg)
 
-## Assets
+White: Iris base. Blue, top left: symbols, digits and navigation (hold `⌫` or `⌦`). Orange, top right: media, mouse and system (hold `⏎`). Grey, bottom left: QWERTY.
 
-- [BASE](assets/BASE.png)
-- [NAV-EDIT-NUM](assets/NAV-EDIT-NUM.png)
-- [SYM-NUM-FN](assets/SYM-NUM-FN.png)
-- [MEDIA](assets/MEDIA.png)
-- [GAME](assets/GAME.png)
-- [GAME-ALT](assets/GAME-ALT.png)
+## Principles
 
-## Layer 0: Base layer
+- No home-row mods. `⌃` and `⇧` live on the left outer column, `⌘` on the left outer thumb, `⌥` is the hold of `⎋` on the right outer thumb.
+- `⌫` and `⌦` both hold the symbol layer, one per thumb.
+- A plain Shift on the bottom outer key of each half; both at once are Caps Lock.
+- Modifiers and thumbs stay in place on every layer.
 
-Base layer is focused on alpha input and fast typing.
+## Layer 0: Iris
 
-- Alpha keys are on the main typing area.
-- `Tab` is `LCTL_T(KC_TAB)`:
-  - tap = `Tab`
-  - hold = `Control`
-- Left and right `Shift` are regular dedicated keys for fast typing.
-- `Space` is on thumb.
-- All major mods (`Shift`, `Control`, `GUI`, `Alt`) are available any time on dedicated keys, not home-row mods.
-- `Enter` is intentionally moved to other layers and combos.
+![Iris](assets/layer-base.svg)
 
-![Base layer](assets/BASE.png)
+| Position | Tap | Hold |
+| --- | --- | --- |
+| Left outer column | `⇥` `⌃` `⇧` | |
+| Right outer column | `[` `]` `⇧` | |
+| Left thumbs, outer → inner | `⌘` `⌫` `␣` | `⌫` → symbols |
+| Right thumbs, inner → outer | `⏎` `⌦` `⎋` | `⏎` → system, `⌦` → symbols, `⎋` → `⌥` |
+
+The alphas are [Iris](https://grobakh.github.io/iris/): `srnt` under the left hand, `caei` under the right, `ou` above `ae`, `z x , . /` in their usual places.
+
+## Layer 1: QWERTY
+
+![QWERTY](assets/layer-qwerty.svg)
+
+The same frame with QWERTY letters; `'` moves to the right outer column. A default layer, set and cleared from the system layer. Used for Russian ЙЦУКЕН, games and guests.
+
+## Layer 5: symbols, digits, navigation (hold `⌫` or `⌦`)
+
+![Symbols and navigation](assets/layer-sym-nav.svg)
+
+- Left: `1–5`; inverted-T arrows with `Home`/`End` beside `↑` and `PgUp`/`PgDn` on the inner column; `⌘` and `⌥` on the pinky column next to the arrows; `⎋` top outer.
+- Right: `6–0`; `- ( ) [ ]` on the home row; `= ; ^ & *` on the bottom row; `` ` `` `\` on the outer column.
+- Key overrides on this layer: Shift + `(` `)` → `<` `>`; Shift + `[` `]` → `[` `]`. Shift + `=` → `=` and Shift + `\` → `\` are present but disabled.
+
+## Layer 6: media, mouse, system (hold `⏎`)
+
+![Media, mouse and system](assets/layer-media-mouse.svg)
+
+- Left top row: `⏯`, Iris as default layer, `⌃⌥⌘1` (ABC), QWERTY as default layer, `⌃⌥⌘2` (Russian), `⌃⌥⌘3` (Greek).
+- Left: mouse inverted T, horizontal wheel beside `M↑`, vertical wheel on the inner column; thumbs: `⌃⌥⌘`, right click, left click.
+- Right: `F9–F12` / `F5–F8` / `F1–F4`; `Mute`, `Vol−`, `Vol+` on the inner column; `⌃⌥⌘[` / `⌃⌥⌘]` (previous / next app) on the outer column.
 
 ## Combos
 
-Important combos from the Vial config:
+| Keys | Result |
+| --- | --- |
+| `⇧` + `⇧` | Caps Lock |
+| `⌃` + `␣` | `⏎` |
+| `⌃` + `⌘` | `⌘V` |
 
-- `LShift + RShift` -> `Caps Lock`
-- `MO(4) + MO(5)` -> `MO(6)` while any of one is held after press
-- `MO(4) + Space` -> `Enter`
+## macOS
 
-The `MO(4) + Space` combo is a convenience/safety combo to reduce false actions when `Space` is hit first. On layer 4, that same thumb key is already `Enter`.
+`⌃⌥⌘` is a [Hammerspoon](https://www.hammerspoon.org/) lead: `1` `2` `3` switch input source (ABC, Russian, Greek), `[` `]` cycle apps, `,` `.` move a window between displays, `/` opens a window switcher, letters launch apps.
 
-## Layer 4: Navigation, editorial, true numpad
+## Settings
 
-Layer 4 combines navigation, editing flow, and a real numpad block.
+Tapping term 165 ms, permissive hold on, combo term 50 ms, Auto Shift off.
 
-- Navigation cluster: `Home`, `End`, arrows, `PgUp`, `PgDn`
-- Editorial flow with one hand: `Backspace`, `Enter`, and `Cut/Copy/Paste` on common positions
-- This helps keep editing muscle memory even if I switch to a non-QWERTY layout later
-- Right side is a true numpad (`KP_0`-`KP_9`, operators, `KP_ENTER`)
-- `Ctrl+Tab` is easy to press here (on base layer it is hard/impossible in practice)
+## Files
 
-![Navigation / Editorial / Numpad](assets/NAV-EDIT-NUM.png)
-
-## Layer 5: Symbols, numbers, function row
-
-Layer 5 puts symbols in the center row because symbols are used more often than numbers. I use the numpad for numbers instead.
-
-- Symbols are prioritized in easy reach
-- Number keys are still present
-- Function keys are included
-
-![Symbols / Numbers / Function layer](assets/SYM-NUM-FN.png)
-
-## Layer 6: Media, mouse, control layer
-
-Layer 6 is enabled by pressing `MO(4)` + `MO(5)` together.
-
-- Press both `MO` keys, then release left hand:
-  - left hand can do mouse movement, wheel, buttons, and volume
-- With right hand, keep holding the `MO` key to keep layer 6 active
-- Mouse speed can be controlled from this layer (`KC_ACL0/1/2`)
-- This layer also contains default layer switches (`DF(2)`, `DF(1)`, `DF(0)`)
-
-![Media and mouse layer](assets/MEDIA.png)
-
-## Gaming layouts
-
-From layer 6, I can switch default layout to gaming layers.
-
-- Switch to gaming default layout
-- Switch to alternate gaming default layout
-- Use left-thumb mod in gaming to toggle numbers when needed in game
-
-![Gaming layer](assets/GAME.png)
-![Alternate gaming layer](assets/GAME-ALT.png)
+- `vial/corne.vil`: the keymap. Load it in Vial with *File → Load saved layout*.
+- `tools/render_keymap.py`: renders every picture in `assets/` from the `.vil` (`python3 tools/render_keymap.py`).
+- `index.html`, `ru/index.html`: the GitHub Pages site.

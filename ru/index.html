@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Раскладка W-Corne · Iris на 46 клавишах</title>
+<meta name="description" content="Четырёхслойная раскладка Vial для сплит-клавиатуры W-Corne на 46 клавиш под алфавитную раскладку Iris. Все слои, комбо и настройки.">
+<meta name="color-scheme" content="dark">
+<meta property="og:title" content="Раскладка W-Corne · Iris на 46 клавишах">
+<meta property="og:description" content="Четырёхслойная раскладка Vial для W-Corne под алфавитную раскладку Iris.">
+<meta property="og:image" content="https://grobakh.github.io/corne-layout/assets/overview.svg">
+<link rel="alternate" hreflang="en" href="https://grobakh.github.io/corne-layout/">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="./">W-Corne <span>keymap</span></a>
+    <nav class="topnav">
+      <a href="#overview">Обзор</a>
+      <a href="#base">Iris</a>
+      <a href="#qwerty">QWERTY</a>
+      <a href="#symbols">Символы</a>
+      <a href="#system">Система</a>
+      <a href="#combos">Комбо</a>
+      <a href="#macos">macOS</a>
+      <a href="https://grobakh.github.io/iris/ru/">Раскладка Iris ↗</a>
+    </nav>
+    <a class="lang" href="../" hreflang="en">EN</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <p class="eyebrow">Vial · QMK · W-Corne</p>
+    <h1>Раскладка клавиатуры <span class="grad">под Iris</span> на 46 клавишах</h1>
+    <p class="lede">Четыре слоя на сплите с колоночным сдвигом: буквы Iris, запасной QWERTY, слой символов, цифр и навигации и слой медиа, мыши и системы. Без модификаторов на домашнем ряду. У каждого модификатора своя клавиша, и на всех слоях она на одном месте.</p>
+    <div class="buttons">
+      <a class="btn primary" href="../vial/corne.vil" download>Скачать corne.vil</a>
+      <a class="btn" href="https://grobakh.github.io/iris/ru/">Про Iris →</a>
+      <a class="btn" href="https://github.com/grobakh/corne-layout">GitHub</a>
+    </div>
+    <ul class="chips">
+      <li><b>Клавиатура</b>W-Corne, 46 клавиш (42 заняты)</li>
+      <li><b>Форма</b>сплит, колоночный сдвиг</li>
+      <li><b>Свитчи</b>Kailh Choc low-profile silent</li>
+      <li><b>Прошивка</b>Vial (QMK)</li>
+      <li><b>Слоёв</b>4</li>
+      <li><b>Основа</b>Iris</li>
+      <li><b>Home-row mods</b>нет</li>
+      <li><b>ОС</b>macOS</li>
+    </ul>
+  </section>
+
+  <section id="overview" class="wide">
+    <figure>
+      <img src="../assets/overview.svg" alt="Все четыре слоя на одной картинке: Iris в центре клавиш, символы и навигация синим слева сверху, медиа и система оранжевым справа сверху, QWERTY серым слева снизу.">
+      <ul class="legend">
+        <li><span class="swatch" style="background:#e8eaf0"></span>Iris, основной слой (в центре)</li>
+        <li><span class="swatch" style="background:#6cb6ff"></span>Символы, цифры, навигация: держать <kbd>⌫</kbd> или <kbd>⌦</kbd> (слева сверху)</li>
+        <li><span class="swatch" style="background:#ffaa5a"></span>Медиа, мышь, система: держать <kbd>⏎</kbd> (справа сверху)</li>
+        <li><span class="swatch" style="background:#a7afbd"></span>QWERTY (слева снизу)</li>
+      </ul>
+      <figcaption>Вся раскладка на одной доске. Пунктиром показаны по две внутренние клавиши каждой половины; они оставлены пустыми.</figcaption>
+    </figure>
+  </section>
+
+  <div class="col">
+    <h2><span class="num">00</span>Как это устроено</h2>
+    <div class="cards">
+      <div class="card"><h4>Модификаторы — это клавиши</h4><p><kbd>⌃</kbd> и <kbd>⇧</kbd> на левой внешней колонке, <kbd>⌘</kbd> на левом внешнем большом пальце, <kbd>⌥</kbd> под <kbd>⎋</kbd> на правом внешнем. Ничто на домашнем ряду не превращается в модификатор, если по нему прокатиться.</p></div>
+      <div class="card"><h4>Две двери в символы</h4><p>И <kbd>⌫</kbd>, и <kbd>⌦</kbd> удерживают слой символов, по одной на каждый большой палец. Слой держит та рука, которая не набирает символ.</p></div>
+      <div class="card"><h4>Два Shift</h4><p>На нижней внешней клавише каждой половины обычный Shift, так что заглавную набирают противоположной рукой. Оба вместе — Caps Lock.</p></div>
+      <div class="card"><h4>Enter под большим пальцем</h4><p>Нажатие правого внутреннего большого — <kbd>⏎</kbd>, удержание — системный слой. <kbd>⌃</kbd>+<kbd>␣</kbd> — второй Enter для левой руки.</p></div>
+      <div class="card"><h4>Один скелет на всех слоях</h4><p>Модификаторы и клавиши больших пальцев не двигаются ни на одном из четырёх слоёв, поэтому <kbd>⌘</kbd><kbd>←</kbd>, <kbd>⇧</kbd><kbd>⌥</kbd><kbd>→</kbd> и прочее набираются не задумываясь.</p></div>
+      <div class="card"><h4>Спокойные тайминги</h4><p>Tapping term 165 мс и permissive hold: клавиша, нажатая и отпущенная при зажатой слоевой, сразу берёт слой, а перекрывающийся ролл остаётся нажатием.</p></div>
+    </div>
+
+    <h2 id="base"><span class="num">L0</span>Iris, основной слой</h2>
+    <span class="layer-tag"><i style="background:#e8eaf0"></i>слой по умолчанию</span>
+  </div>
+  <figure class="bleed">
+    <img src="../assets/layer-base.svg" alt="Слой 0: буквы Iris, слева Tab, Control и Shift, справа скобки и Shift, большие пальцы Command, Backspace, Space, Enter, Delete, Escape.">
+  </figure>
+  <div class="col">
+    <p>Тридцать буквенных клавиш занимает <strong>Iris</strong>, моя раскладка: <code>s r n t</code> под пальцами левой руки, <code>c a e i</code> под правой, <code>o u</code> над <code>a e</code>, а <code>z x , . /</code> там, где их ждёт любой, кто печатал на QWERTY. Левая рука: <code>f l h w k</code> / <code>s r n t b</code> / <code>z x m d v</code>, правая: <code>q p o u j</code> / <code>y c a e i</code> / <code>' g , . /</code>.</p>
+    <a class="xlink" href="https://grobakh.github.io/iris/ru/">
+      <span>
+        <span class="k">Раскладка на этом слое</span>
+        <span class="t">Iris: почему буквы стоят именно так</span>
+        <span class="d">Ядро, сравнение с Focal и физический симулятор, который ставит Iris первой из 313 раскладок.</span>
+      </span>
+      <span class="arrow">→</span>
+    </a>
+    <div class="tablewrap"><table>
+      <thead><tr><th>Место</th><th>Нажатие</th><th>Удержание</th></tr></thead>
+      <tbody>
+        <tr><td>Левая внешняя колонка</td><td><kbd>⇥</kbd> · <kbd>⌃</kbd> · <kbd>⇧</kbd></td><td>—</td></tr>
+        <tr><td>Правая внешняя колонка</td><td><kbd>[</kbd> · <kbd>]</kbd> · <kbd>⇧</kbd></td><td>с Shift — <kbd>{</kbd> <kbd>}</kbd></td></tr>
+        <tr><td>Левые большие, снаружи внутрь</td><td><kbd>⌘</kbd> · <kbd>⌫</kbd> · <kbd>␣</kbd></td><td><kbd>⌫</kbd> держит символы</td></tr>
+        <tr><td>Правые большие, изнутри наружу</td><td><kbd>⏎</kbd> · <kbd>⌦</kbd> · <kbd>⎋</kbd></td><td><kbd>⏎</kbd> держит систему, <kbd>⌦</kbd> — символы, <kbd>⎋</kbd> — это <kbd>⌥</kbd></td></tr>
+        <tr><td>Пунктуация нижнего ряда</td><td><kbd>'</kbd> <kbd>,</kbd> <kbd>.</kbd> <kbd>/</kbd></td><td>с Shift — <kbd>"</kbd> <kbd>&lt;</kbd> <kbd>&gt;</kbd> <kbd>?</kbd></td></tr>
+      </tbody>
+    </table></div>
+
+    <h2 id="qwerty"><span class="num">L1</span>QWERTY</h2>
+    <span class="layer-tag"><i style="background:#a7afbd"></i>слой по умолчанию, включается с системного слоя</span>
+  </div>
+  <figure class="bleed">
+    <img src="../assets/layer-qwerty.svg" alt="Слой 1: буквы QWERTY в той же рамке модификаторов и больших пальцев.">
+  </figure>
+  <div class="col">
+    <p>Та же рамка с буквами QWERTY. <code>;</code> встаёт под правый мизинец, <code>'</code> уходит на правую внешнюю колонку. Это слой <em>по умолчанию</em>, а не временный: на системном слое есть клавиша, которая делает основой QWERTY, и клавиша, которая возвращает Iris. QWERTY нужен для русской ЙЦУКЕН, для игр и для тех, кто сел за чужую клавиатуру.</p>
+
+    <h2 id="symbols"><span class="num">L5</span>Символы, цифры и навигация</h2>
+    <span class="layer-tag"><i style="background:#6cb6ff"></i>держать <kbd>⌫</kbd> или <kbd>⌦</kbd></span>
+  </div>
+  <figure class="bleed">
+    <img src="../assets/layer-sym-nav.svg" alt="Слой 5: цифры 1–5 и навигация под левой рукой, цифры 6–0 и символы под правой. Мелкие серые подписи — то, что даёт Shift.">
+  </figure>
+  <div class="col">
+    <p><strong>Левая рука: навигация.</strong> Цифры <code>1–5</code> на верхнем ряду. Стрелки — перевёрнутая «Т» под безымянным, средним и указательным: <kbd>↑</kbd> на домашнем ряду, <kbd>←</kbd> <kbd>↓</kbd> <kbd>→</kbd> под ним. <kbd>Home</kbd> и <kbd>End</kbd> по бокам от <kbd>↑</kbd>, <kbd>PgUp</kbd> и <kbd>PgDn</kbd> на внутренней колонке. В колонке мизинца <kbd>⌘</kbd> и <kbd>⌥</kbd> прямо рядом со стрелками, так что <kbd>⌘</kbd><kbd>←</kbd> (в начало строки) и <kbd>⌥</kbd><kbd>→</kbd> (на слово вперёд) делаются одной рукой, пока правый большой держит слой. <kbd>⎋</kbd> на верхней внешней клавише.</p>
+    <p><strong>Правая рука: цифры и символы.</strong> Цифры <code>6–0</code> сверху; <code>- ( ) [ ]</code> на домашнем ряду; <code>= ; ^ &amp; *</code> снизу; <code>` \</code> на внешней колонке. Серые подписи на картинке — то, что даёт Shift.</p>
+
+    <h3>Где живёт каждый ASCII-символ</h3>
+    <div class="tablewrap"><table>
+      <thead><tr><th>Символы</th><th>Где</th></tr></thead>
+      <tbody>
+        <tr><td><kbd>!</kbd> <kbd>@</kbd> <kbd>#</kbd> <kbd>$</kbd> <kbd>%</kbd></td><td>Слой символов, Shift + <code>1–5</code></td></tr>
+        <tr><td><kbd>^</kbd> <kbd>&amp;</kbd> <kbd>*</kbd></td><td>Слой символов, правый нижний ряд (и Shift + <code>6 7 8</code>)</td></tr>
+        <tr><td><kbd>(</kbd> <kbd>)</kbd></td><td>Слой символов, правый домашний ряд под указательным и средним</td></tr>
+        <tr><td><kbd>&lt;</kbd> <kbd>&gt;</kbd></td><td>Слой символов, Shift + <kbd>(</kbd> <kbd>)</kbd>; и Shift + <kbd>,</kbd> <kbd>.</kbd> на основном</td></tr>
+        <tr><td><kbd>[</kbd> <kbd>]</kbd></td><td>Домашний ряд слоя символов; и правая внешняя колонка основного</td></tr>
+        <tr><td><kbd>{</kbd> <kbd>}</kbd></td><td>Основной слой, Shift + <kbd>[</kbd> <kbd>]</kbd></td></tr>
+        <tr><td><kbd>-</kbd> <kbd>_</kbd> · <kbd>=</kbd> <kbd>+</kbd></td><td>Слой символов, внутренняя колонка, без Shift и с ним</td></tr>
+        <tr><td><kbd>;</kbd> <kbd>:</kbd></td><td>Слой символов, под <kbd>(</kbd> указательного</td></tr>
+        <tr><td><kbd>`</kbd> <kbd>~</kbd> · <kbd>\</kbd> <kbd>|</kbd></td><td>Слой символов, правая внешняя колонка</td></tr>
+        <tr><td><kbd>'</kbd> <kbd>"</kbd> · <kbd>,</kbd> <kbd>.</kbd> <kbd>/</kbd> <kbd>?</kbd></td><td>Основной слой, нижний ряд</td></tr>
+      </tbody>
+    </table></div>
+
+    <h3>Key overrides</h3>
+    <p>Четыре переопределения Vial работают только на слое символов:</p>
+    <div class="tablewrap"><table>
+      <thead><tr><th>Shift +</th><th>Даёт</th><th>Зачем</th></tr></thead>
+      <tbody>
+        <tr><td><kbd>(</kbd> · <kbd>)</kbd></td><td><kbd>&lt;</kbd> · <kbd>&gt;</kbd></td><td>Угловые скобки на тех же клавишах, что и круглые, для дженериков и HTML.</td></tr>
+        <tr><td><kbd>[</kbd> · <kbd>]</kbd></td><td><kbd>[</kbd> · <kbd>]</kbd></td><td>Квадратная скобка, набранная, пока Shift ещё зажат от предыдущего символа, остаётся квадратной.</td></tr>
+      </tbody>
+    </table></div>
+    <p>Ещё два, Shift + <kbd>=</kbd> → <kbd>=</kbd> и Shift + <kbd>\</kbd> → <kbd>\</kbd>, лежат в файле выключенными, поэтому <kbd>+</kbd> и <kbd>|</kbd> работают как обычно.</p>
+
+    <h2 id="system"><span class="num">L6</span>Медиа, мышь и система</h2>
+    <span class="layer-tag"><i style="background:#ffaa5a"></i>держать <kbd>⏎</kbd></span>
+  </div>
+  <figure class="bleed">
+    <img src="../assets/layer-media-mouse.svg" alt="Слой 6: переключатели раскладок и источников ввода, мышь и колесо под левой рукой; F1–F12 и громкость под правой.">
+  </figure>
+  <div class="col">
+    <p><strong>Левая рука: переключатели и мышь.</strong> Верхний ряд: <kbd>⏯</kbd> · <kbd>Iris</kbd> · <kbd>ABC</kbd> · <kbd>QWERTY</kbd> · <kbd>RU</kbd> · <kbd>ΕΛ</kbd>. <kbd>Iris</kbd> и <kbd>QWERTY</kbd> меняют основной слой; <kbd>ABC</kbd>, <kbd>RU</kbd> и <kbd>ΕΛ</kbd> шлют <kbd>⌃⌥⌘</kbd> + <kbd>1</kbd> / <kbd>2</kbd> / <kbd>3</kbd>, а macOS превращает это в источник ввода (см. <a href="#macos">ниже</a>). Указатель мыши — та же перевёрнутая «Т», что и стрелки; горизонтальное колесо по бокам от <kbd>M↑</kbd>, вертикальное на внутренней колонке. Большие пальцы кликают: <kbd>Click</kbd> на пробеле, <kbd>R·Click</kbd> на бэкспейсе, а на внешнем — <kbd>⌃⌥⌘</kbd>.</p>
+    <p><strong>Правая рука: F-клавиши и громкость.</strong> <code>F1–F12</code> стоят блоком 3 × 4, как нампад: <code>F9–F12</code> сверху, <code>F5–F8</code> на домашнем ряду, <code>F1–F4</code> снизу. Внутренняя колонка указательного — <kbd>Mute</kbd>, <kbd>Vol−</kbd>, <kbd>Vol+</kbd>. Внешняя колонка шлёт <kbd>⌃⌥⌘</kbd> + <kbd>[</kbd> / <kbd>]</kbd>: предыдущее и следующее приложение.</p>
+
+    <h2 id="combos"><span class="num">⌁</span>Комбо</h2>
+    <p>Две клавиши, нажатые в пределах 50 мс.</p>
+    <div class="tablewrap"><table>
+      <thead><tr><th>Клавиши</th><th>Даёт</th><th>Зачем</th></tr></thead>
+      <tbody>
+        <tr><td><kbd>⇧</kbd> + <kbd>⇧</kbd></td><td>Caps Lock</td><td>Оба Shift разом.</td></tr>
+        <tr><td><kbd>⌃</kbd> + <kbd>␣</kbd></td><td><kbd>⏎</kbd></td><td>Enter одной левой, пока правая на мыши.</td></tr>
+        <tr><td><kbd>⌃</kbd> + <kbd>⌘</kbd></td><td><kbd>⌘</kbd><kbd>V</kbd></td><td>Вставка одной левой.</td></tr>
+      </tbody>
+    </table></div>
+
+    <h2 id="macos"><span class="num">⌘</span>Со стороны macOS</h2>
+    <p>Клавиатура шлёт аккорды <kbd>⌃⌥⌘</kbd>, а <a href="https://www.hammerspoon.org/">Hammerspoon</a> превращает их в действия. <kbd>⌃⌥⌘</kbd> — это <em>лид</em>; на системном слое он под внешним большим пальцем.</p>
+    <div class="tablewrap"><table>
+      <thead><tr><th>Лид +</th><th>Действие</th></tr></thead>
+      <tbody>
+        <tr><td><kbd>1</kbd> · <kbd>2</kbd> · <kbd>3</kbd></td><td>Источник ввода ABC · русский · греческий</td></tr>
+        <tr><td><kbd>[</kbd> · <kbd>]</kbd></td><td>Предыдущее · следующее приложение; с <kbd>⇧</kbd> — предыдущее · следующее окно текущего</td></tr>
+        <tr><td><kbd>,</kbd> · <kbd>.</kbd></td><td>Перенести окно на предыдущий · следующий монитор</td></tr>
+        <tr><td><kbd>/</kbd></td><td>Переключатель окон</td></tr>
+        <tr><td><kbd>⇥</kbd></td><td>Выпадающий терминал</td></tr>
+        <tr><td><kbd>z</kbd> · <kbd>m</kbd> · <kbd>x</kbd></td><td>Окно: zoom · средний размер · во весь экран</td></tr>
+        <tr><td>буква</td><td>Запустить приложение или перейти в него</td></tr>
+      </tbody>
+    </table></div>
+    <p>Верхний ряд системного слоя ставит каждый язык в пару с основным слоем, на котором он набирается: <kbd>Iris</kbd> + <kbd>ABC</kbd> для английского; <kbd>QWERTY</kbd> + <kbd>RU</kbd> для русского, потому что ЙЦУКЕН позиционная и ждёт коды клавиш QWERTY; <kbd>ΕΛ</kbd> для греческого, раскладка которого в macOS фонетическая, так что α, β, γ ложатся на клавиши Iris с a, b, g.</p>
+
+    <h2 id="settings"><span class="num">⏱</span>Настройки QMK</h2>
+    <div class="tablewrap"><table>
+      <thead><tr><th>Настройка</th><th class="n">Значение</th></tr></thead>
+      <tbody>
+        <tr><td>Tapping term</td><td class="n">165 мс</td></tr>
+        <tr><td>Permissive hold</td><td class="n">вкл.</td></tr>
+        <tr><td>Combo term</td><td class="n">50 мс</td></tr>
+        <tr><td>Auto Shift</td><td class="n">выкл.</td></tr>
+        <tr><td>Mouse keys</td><td class="n">по умолчанию QMK</td></tr>
+      </tbody>
+    </table></div>
+
+    <h2 id="files"><span class="num">↓</span>Файлы</h2>
+    <ul>
+      <li><a href="../vial/corne.vil"><code>vial/corne.vil</code></a> — сама раскладка. Откройте <a href="https://vial.rocks/">Vial</a>, подключите клавиатуру, <em>File → Load saved layout</em>.</li>
+      <li><a href="../tools/render_keymap.py"><code>tools/render_keymap.py</code></a> рисует все картинки этой страницы из <code>.vil</code>. После правки раскладки: <code>python3 tools/render_keymap.py</code>.</li>
+    </ul>
+
+    <a class="xlink" href="https://grobakh.github.io/iris/ru/">
+      <span>
+        <span class="k">Дальше</span>
+        <span class="t">Алфавитная раскладка Iris</span>
+        <span class="d">Статья о раскладке, под которую сделана эта клавиатура: ядро, цифры и симулятор, который за ними стоит.</span>
+      </span>
+      <span class="arrow">→</span>
+    </a>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="wide">
+    <span>Раскладка W-Corne, <a href="https://github.com/grobakh">grobakh</a></span>
+    <span><a href="https://grobakh.github.io/iris/ru/">Раскладка Iris</a> · <a href="https://github.com/grobakh/corne-layout">Исходники</a> · <a href="../" hreflang="en">English version</a></span>
+  </div>
+</footer>
+</body>
+</html>
